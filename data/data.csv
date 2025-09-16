@@ -1,0 +1,84 @@
+TransactionID,Date,CustomerID,CustomerName,ProductID,ProductName,Category,Quantity,UnitPrice,TotalAmount
+1,01/09/2023,C001,John Doe,P001,Widget A,Electronics,2,25,50
+2,02/09/2023,C002,Jane Smith,P002,Widget B,Electronics,1,15,15
+3,03/09/2023,C001,John Doe,P003,Gadget C,Home Goods,3,10,30
+4,04/09/2023,C003,Alice Johnson,P001,Widget A,Electronics,1,25,25
+5,05/09/2023,C004,Bob Brown,P002,Widget B,Electronics,5,15,75
+6,06/09/2023,C002,Jane Smith,P004,Appliance D,Home Goods,2,40,80
+7,07/09/2023,C005,Charlie Green,P005,Tool E,Tools,4,20,80
+8,08/09/2023,C006,Emily White,P003,Gadget C,Home Goods,1,10,10
+9,09/09/2023,C001,John Doe,P006,Gadget F,Electronics,3,30,90
+10,10/09/2023,C007,Frank Black,P002,Widget B,Electronics,1,15,15
+11,11/09/2023,C008,Grace Lee,P001,Widget A,Electronics,2,25,50
+12,12/09/2023,C009,Henry Adams,P003,Gadget C,Home Goods,3,10,30
+13,13/09/2023,C001,John Doe,P002,Widget B,Electronics,1,15,15
+14,14/09/2023,C010,Isabella Scott,P004,Appliance D,Home Goods,4,40,160
+15,15/09/2023,C011,Jack Taylor,P005,Tool E,Tools,2,20,40
+16,16/09/2023,C012,Lily Martinez,P006,Gadget F,Electronics,1,30,30
+17,17/09/2023,C013,Mike Wilson,P001,Widget A,Electronics,3,25,75
+18,18/09/2023,C014,Nora King,P002,Widget B,Electronics,1,15,15
+19,19/09/2023,C015,Oliver Harris,P003,Gadget C,Home Goods,2,10,20
+20,20/09/2023,C001,John Doe,P004,Appliance D,Home Goods,1,40,40
+21,21/09/2023,C016,Paul Walker,P001,Widget A,Electronics,2,25,50
+22,22/09/2023,C017,Quinn Rogers,P002,Widget B,Electronics,1,15,15
+23,23/09/2023,C018,Rachel Adams,P003,Gadget C,Home Goods,3,10,30
+24,24/09/2023,C019,Sam Edwards,P001,Widget A,Electronics,1,25,25
+25,25/09/2023,C020,Tina Brown,P002,Widget B,Electronics,5,15,75
+26,26/09/2023,C021,Uma Johnson,P004,Appliance D,Home Goods,2,40,80
+27,27/09/2023,C022,Victor Lee,P005,Tool E,Tools,4,20,80
+28,28/09/2023,C023,Wendy Clark,P006,Gadget F,Electronics,1,30,30
+29,29/09/2023,C024,Xander Garcia,P003,Gadget C,Home Goods,3,10,30
+30,30/09/2023,C025,Yara Martin,P002,Widget B,Electronics,1,15,15
+31,01/10/2023,C026,Zachary White,P001,Widget A,Electronics,2,25,50
+32,02/10/2023,C027,Alice Cooper,P004,Appliance D,Home Goods,4,40,160
+33,03/10/2023,C028,Brian Smith,P005,Tool E,Tools,2,20,40
+34,04/10/2023,C029,Carol Taylor,P006,Gadget F,Electronics,1,30,30
+35,05/10/2023,C030,Derek Johnson,P002,Widget B,Electronics,3,15,45
+36,06/10/2023,C031,Eva Brown,P003,Gadget C,Home Goods,2,10,20
+37,07/10/2023,C032,Frank Harris,P001,Widget A,Electronics,1,25,25
+38,08/10/2023,C033,Grace Lee,P002,Widget B,Electronics,2,15,30
+39,09/10/2023,C034,Henry Adams,P004,Appliance D,Home Goods,5,40,200
+40,10/10/2023,C035,Isabella Scott,P005,Tool E,Tools,3,20,60
+41,11/10/2023,C036,Jack Martin,P006,Gadget F,Electronics,2,30,60
+42,12/10/2023,C037,Lily Martinez,P001,Widget A,Electronics,1,25,25
+43,13/10/2023,C038,Mike Wilson,P002,Widget B,Electronics,4,15,60
+44,14/10/2023,C039,Nora King,P003,Gadget C,Home Goods,2,10,20
+45,15/10/2023,C040,Oliver Harris,P004,Appliance D,Home Goods,1,40,40
+46,16/10/2023,C041,Paul Walker,P005,Tool E,Tools,5,20,100
+47,17/10/2023,C042,Quinn Rogers,P001,Widget A,Electronics,3,25,75
+48,18/10/2023,C043,Rachel Adams,P002,Widget B,Electronics,1,15,15
+49,19/10/2023,C044,Sam Edwards,P003,Gadget C,Home Goods,2,10,20
+50,20/10/2023,C045,Tina Brown,P004,Appliance D,Home Goods,1,40,40
+51,21/10/2023,C046,Uma Johnson,P005,Tool E,Tools,2,20,40
+52,22/10/2023,C047,Victor Lee,P006,Gadget F,Electronics,1,30,30
+53,23/10/2023,C048,Wendy Clark,P001,Widget A,Electronics,3,25,75
+54,24/10/2023,C049,Xander Garcia,P002,Widget B,Electronics,4,15,60
+55,25/10/2023,C050,Yara Martin,P003,Gadget C,Home Goods,1,10,10
+56,26/10/2023,C051,Zachary White,P004,Appliance D,Home Goods,5,40,200
+57,27/10/2023,C052,Alice Cooper,P005,Tool E,Tools,2,20,40
+58,28/10/2023,C053,Brian Smith,P006,Gadget F,Electronics,1,30,30
+59,29/10/2023,C054,Carol Taylor,P001,Widget A,Electronics,3,25,75
+60,30/10/2023,C055,Derek Johnson,P002,Widget B,Electronics,2,15,30
+61,31/10/2023,C056,Eva Brown,P003,Gadget C,Home Goods,1,10,10
+62,01/11/2023,C057,Frank Harris,P004,Appliance D,Home Goods,4,40,160
+63,02/11/2023,C058,Grace Lee,P005,Tool E,Tools,2,20,40
+64,03/11/2023,C059,Henry Adams,P006,Gadget F,Electronics,1,30,30
+65,04/11/2023,C060,Isabella Scott,P001,Widget A,Electronics,3,25,75
+66,05/11/2023,C061,Jack Martin,P002,Widget B,Electronics,1,15,15
+67,06/11/2023,C062,Lily Martinez,P003,Gadget C,Home Goods,2,10,20
+68,07/11/2023,C063,Mike Wilson,P004,Appliance D,Home Goods,1,40,40
+69,08/11/2023,C064,Nora King,P005,Tool E,Tools,5,20,100
+70,09/11/2023,C065,Oliver Harris,P001,Widget A,Electronics,2,25,50
+71,10/11/2023,C066,Paul Walker,P002,Widget B,Electronics,1,15,15
+72,11/11/2023,C067,Quinn Rogers,P003,Gadget C,Home Goods,3,10,30
+73,12/11/2023,C068,Rachel Adams,P004,Appliance D,Home Goods,1,40,40
+74,13/11/2023,C069,Sam Edwards,P005,Tool E,Tools,4,20,80
+75,14/11/2023,C070,Tina Brown,P006,Gadget F,Electronics,1,30,30
+76,15/11/2023,C071,Uma Johnson,P001,Widget A,Electronics,3,25,75
+77,16/11/2023,C072,Victor Lee,P002,Widget B,Electronics,2,15,30
+78,17/11/2023,C073,Wendy Clark,P003,Gadget C,Home Goods,1,10,10
+79,18/11/2023,C074,Xander Garcia,P004,Appliance D,Home Goods,5,40,200
+80,19/11/2023,C075,Yara Martin,P005,Tool E,Tools,2,20,40
+81,20/11/2023,C076,Zachary White,P006,Gadget F,Electronics,1,30,30
+82,21/11/2023,C077,Alice Cooper,P001,Widget A,Electronics,3,25,75
+83,22/11/2023,C078,Brian Smith,P002,Widget B,Electronics,1,15,15
